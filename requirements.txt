@@ -1,0 +1,18 @@
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+
+# Quantum frameworks
+qiskit>=1.0.0
+qiskit-aer>=0.13.0          # High-performance simulators
+pennylane>=0.34.0           # Quantum ML
+pennylane-lightning[gpu]    # GPU acceleration for PennyLane
+
+# For CUDA Quantum (install separately via pip install cuda-quantum)
+# See: https://nvidia.github.io/cuda-quantum/latest/install.html
+
+# Visualization and utilities
+pylatexenc>=2.10            # For Qiskit circuit drawing
+ipywidgets>=8.0.0           # Interactive widgets
+jupyter>=1.0.0              # Notebooks for experimentation
